@@ -1303,7 +1303,7 @@ T[19155]={{lvl=0,qid=7867,title="Outrider Standard Care Package"}}
 T[19483]={{lvl=0,qid=7161,title="신병 계급장",titleEn="Proving Grounds (Horde)"}}
 T[19484]={{lvl=0,qid=7162,title="신병 계급장",titleEn="Proving Grounds (Alliance)"}}
 T[20133]={{choice=true,lvl=60,minLevel=58,qid=97169,side="both",title="다크리버의 위협"},{choice=true,lvl=60,minLevel=58,qid=8258,side="both",title="다크리버의 위협",titleEn="The Darkreaver Menace"}}
-T[20134]={{choice=true,lvl=60,minLevel=58,qid=97169,side="both",title="다크리버의 위협"}}
+T[20134]={{choice=true,lvl=60,minLevel=58,qid=97169,side="both",title="다크리버의 위협"},{lvl=60,minLevel=58,qid=8259,side="both",title="보다 적절한 보상"}}
 T[20228]={{lvl=45,qid=8265,title="고급 파멸단 구급품",titleEn="Defiler's Advanced Care Package"}}
 T[20229]={{lvl=0,qid=8263,title="기본 파멸단 구급품",titleEn="Defiler's Basic Care Package"}}
 T[20230]={{lvl=0,qid=8264,title="일반 파멸단 구급품",titleEn="Defiler's Standard Care Package"}}
@@ -1329,6 +1329,7 @@ T[190308]={{lvl=20,qid=65602,title="사랑이란 무얼까?",titleEn="What Is Lo
 T[211527]={{lvl=14,qid=79976,title="여기가 분명해",titleEn="This Must Be The Place"}}
 T[213105]={{lvl=40,minLevel=26,qid=79678,side="both",title="시식회"}}
 T[216619]={{lvl=14,qid=79976,title="여기가 분명해",titleEn="This Must Be The Place"}}
+T[219326]={{lvl=50,minLevel=40,qid=81924,side="both",title="수호자의 지혜",titleEn="Wisdom of the Guardians"}}
 T[219343]={{lvl=50,minLevel=45,qid=80455,side="both",title="때를 기다리다"}}
 T[219345]={{lvl=54,minLevel=45,qid=81919,side="both",title="복종"}}
 T[221316]={{lvl=56,minLevel=48,qid=82062,side="both",title="그 뒤로 오래오래"}}
@@ -1338,21 +1339,35 @@ T[226775]={{choice=true,lvl=60,minLevel=58,qid=84147,side="both",title="진지�
 T[226782]={{choice=true,lvl=60,minLevel=58,qid=84147,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84155,side="horde",title="진지한 제안"}}
 T[226788]={{choice=true,lvl=60,minLevel=58,qid=84147,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84155,side="horde",title="진지한 제안"}}
 T[226796]={{choice=true,lvl=60,minLevel=58,qid=84147,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84155,side="horde",title="진지한 제안"}}
-T[226826]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"}}
-T[226827]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"}}
+T[226825]={{lvl=60,minLevel=58,qid=84207,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"},{lvl=60,minLevel=58,qid=84200,side="alliance",title="마지막 보은",titleEn="Saving the Best for Last"}}
+T[226826]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"},{lvl=60,minLevel=58,qid=84184,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
+T[226827]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"},{lvl=60,minLevel=58,qid=84184,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
 T[226828]={{lvl=60,minLevel=58,qid=84168,side="alliance",title="정당한 보상"},{lvl=60,minLevel=58,qid=84175,side="horde",title="정당한 보상"}}
+T[226829]={{lvl=60,minLevel=58,qid=84207,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"},{lvl=60,minLevel=58,qid=84200,side="alliance",title="마지막 보은",titleEn="Saving the Best for Last"}}
 T[226830]={{lvl=60,minLevel=58,qid=84152,side="both",title="진지한 제안"},{lvl=60,minLevel=58,qid=84159,side="horde",title="진지한 제안"}}
-T[226831]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"}}
+T[226831]={{lvl=60,minLevel=58,qid=84191,side="horde",title="안시온의 작별 인사"},{lvl=60,minLevel=58,qid=84184,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
 T[226832]={{lvl=60,minLevel=58,qid=84168,side="alliance",title="정당한 보상"},{lvl=60,minLevel=58,qid=84175,side="horde",title="정당한 보상"}}
 T[226863]={{choice=true,lvl=60,minLevel=58,qid=84154,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84162,side="horde",title="진지한 제안"}}
 T[226865]={{choice=true,lvl=60,minLevel=58,qid=84154,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84162,side="horde",title="진지한 제안"}}
+T[226883]={{lvl=60,minLevel=58,qid=84164,side="alliance",title="정당한 보상",titleEn="Just Compensation"},{lvl=60,minLevel=58,qid=84172,side="horde",title="정당한 보상",titleEn="Just Compensation"}}
 T[226885]={{lvl=60,minLevel=58,qid=84148,side="both",title="진지한 제안"},{lvl=60,minLevel=58,qid=84156,side="horde",title="진지한 제안"}}
-T[226905]={{lvl=60,minLevel=58,qid=84177,side="horde",title="정당한 보상"}}
+T[226886]={{lvl=60,minLevel=58,qid=84204,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"}}
+T[226887]={{lvl=60,minLevel=58,qid=84204,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"}}
+T[226888]={{lvl=60,minLevel=58,qid=84164,side="alliance",title="정당한 보상",titleEn="Just Compensation"},{lvl=60,minLevel=58,qid=84172,side="horde",title="정당한 보상",titleEn="Just Compensation"}}
+T[226905]={{lvl=60,minLevel=58,qid=84177,side="horde",title="정당한 보상"},{lvl=60,minLevel=58,qid=84169,side="alliance",title="정당한 보상",titleEn="Just Compensation"}}
 T[226907]={{lvl=60,minLevel=58,qid=84153,side="both",title="진지한 제안"},{lvl=60,minLevel=58,qid=84161,side="horde",title="진지한 제안"}}
-T[226911]={{lvl=60,minLevel=58,qid=84177,side="horde",title="정당한 보상"}}
+T[226908]={{lvl=60,minLevel=58,qid=84185,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
+T[226910]={{lvl=60,minLevel=58,qid=84185,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
+T[226911]={{lvl=60,minLevel=58,qid=84177,side="horde",title="정당한 보상"},{lvl=60,minLevel=58,qid=84169,side="alliance",title="정당한 보상",titleEn="Just Compensation"}}
+T[226912]={{lvl=60,minLevel=58,qid=84185,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
 T[226929]={{lvl=60,minLevel=58,qid=84149,side="both",title="진지한 제안"},{lvl=60,minLevel=58,qid=84157,side="horde",title="진지한 제안"}}
 T[226930]={{lvl=60,minLevel=58,qid=84165,side="alliance",title="정당한 보상"},{lvl=60,minLevel=58,qid=84173,side="horde",title="정당한 보상"}}
+T[226931]={{lvl=60,minLevel=58,qid=84181,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"},{lvl=60,minLevel=58,qid=84189,side="horde",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
+T[226932]={{lvl=60,minLevel=58,qid=84197,side="alliance",title="마지막 보은",titleEn="Saving the Best for Last"},{lvl=60,minLevel=58,qid=84205,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"}}
+T[226933]={{lvl=60,minLevel=58,qid=84181,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"},{lvl=60,minLevel=58,qid=84189,side="horde",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
 T[226934]={{lvl=60,minLevel=58,qid=84165,side="alliance",title="정당한 보상"},{lvl=60,minLevel=58,qid=84173,side="horde",title="정당한 보상"}}
+T[226935]={{lvl=60,minLevel=58,qid=84197,side="alliance",title="마지막 보은",titleEn="Saving the Best for Last"},{lvl=60,minLevel=58,qid=84205,side="horde",title="마지막 보은",titleEn="Saving the Best for Last"}}
+T[226936]={{lvl=60,minLevel=58,qid=84181,side="alliance",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"},{lvl=60,minLevel=58,qid=84189,side="horde",title="안시온의 작별 인사",titleEn="Anthion's Parting Words"}}
 T[226949]={{choice=true,lvl=60,minLevel=58,qid=84158,side="horde",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84151,side="both",title="진지한 제안"}}
 T[226953]={{choice=true,lvl=60,minLevel=58,qid=84158,side="horde",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=84151,side="both",title="진지한 제안"}}
 T[226970]={{choice=true,lvl=60,minLevel=58,qid=84150,side="both",title="진지한 제안"},{choice=true,lvl=60,minLevel=58,qid=97411,side="horde",title="진지한 제안"}}
@@ -1736,6 +1751,7 @@ T[275837]={{choice=true,lvl=58,minLevel=54,qid=96322,side="both",title="이제�
 T[275838]={{choice=true,lvl=58,minLevel=54,qid=96322,side="both",title="이제는 쓰디쓴 복수"}}
 T[276102]={{choice=true,lvl=42,minLevel=38,qid=95912,side="alliance",title="현상수배: 검귀 카이조"}}
 T[276105]={{lvl=43,minLevel=38,qid=95882,side="horde",title="현상수배: 정찰대장 바르가스"}}
+T[276188]={{lvl=60,minLevel=1,qid=97029,side="both",title="엘루비아나",titleEn="Eluvi'ana"}}
 T[276332]={{choice=true,lvl=57,minLevel=54,qid=97007,side="horde",title="남은 나뭇조각"}}
 T[276333]={{choice=true,lvl=57,minLevel=54,qid=97007,side="horde",title="남은 나뭇조각"}}
 T[276334]={{choice=true,lvl=57,minLevel=54,qid=97007,side="horde",title="남은 나뭇조각"}}
@@ -2506,54 +2522,3 @@ T[18788]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18789]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18790]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18793]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
-T[18794]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
-T[18795]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
-T[18839]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
-T[18841]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
-T[18854]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18856]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18857]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18858]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18859]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18862]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18863]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18864]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18902]={{boss="Lelanai",npc=4730,zone="Darnassus"}}
-T[18949]={{boss="Saenorion",npc=4225,zone="Darnassus"}}
-T[19029]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19030]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19031]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19032]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19045]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19046]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19083]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19084]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19085]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19086]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19087]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19088]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19089]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19090]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19091]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19092]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19093]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19094]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19095]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19096]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19097]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19098]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19099]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19100]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19101]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19102]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19103]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19104]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19301]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19307]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19308]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19309]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19310]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19311]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19312]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19315]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19316]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
