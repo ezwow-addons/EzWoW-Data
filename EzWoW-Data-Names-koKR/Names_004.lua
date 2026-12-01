@@ -4,6 +4,8 @@
 --   subname : [npcID] = subtitle
 local T
 T = EzWoW_Data._Table("Names-koKR", "quest")
+T[5041]="크로스로드의 보급품"
+T[5042]="아감마간의 힘"
 T[5043]="아감마간의 민첩성"
 T[5044]="아감마간의 지혜"
 T[5045]="정신력 상승"
