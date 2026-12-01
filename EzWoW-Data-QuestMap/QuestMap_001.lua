@@ -2583,6 +2583,7 @@ T[5517]={lvl=60,min=55,obj={{"item",12844,25},{"min_reputation",529,42000}},sort
 T[5518]={lvl=60,min=56,obj={{"item",14048,4},{"item",8170,8},{"item",14341,2},{"item",18240,1}},sort=2557}
 T[5519]={lvl=60,min=56,obj={{"item",14048,4},{"item",8170,8},{"item",14341,2},{"item",18240,1}},sort=2557}
 T[5520]={lvl=58,min=53,sort=0}
+T[5521]={lvl=60,min=55,obj={{"item",12844,25},{"min_reputation",529,42000}},sort=28}
 T[5522]={lvl=60,min=57,next=5531,obj={{"item",13761,1}},sort=46}
 T[5523]={lvl=58,min=53,sort=0}
 T[5525]={lvl=60,min=56,obj={{"item",18250,1}},sort=2557}
@@ -2826,6 +2827,8 @@ T[6185]={lvl=60,min=56,next=6186,obj={{"item",16003,1},{"item",16001,1},{"item",
 T[6186]={lvl=60,min=56,next=6187,sort=1519}
 T[6187]={lvl=60,min=56,obj={{"monster",11878,1}},sort=139}
 T[6201]={lvl=65,min=60,obj={{"item",159,1},{"item",2070,1}},sort=2017}
+T[6221]={lvl=55,min=45,obj={{"monster",7156,5},{"monster",7157,5},{"monster",7158,5}},sort=1769}
+T[6241]={lvl=56,min=52,obj={{"monster",7441,6},{"monster",7440,6},{"monster",7442,6}},sort=1769}
 T[6261]={lvl=10,min=10,next=6285,obj={{"item",16115,1}},sort=40}
 T[6281]={lvl=10,min=10,next=6261,obj={{"item",15998,1}},sort=40}
 T[6282]={lvl=26,min=18,next=6283,obj={{"monster",4022,7},{"monster",4025,7},{"monster",4024,7},{"monster",4023,7}},sort=406}
@@ -3143,6 +3146,7 @@ T[7793]={lvl=60,min=26,obj={{"item",4306,60}},sort=1519}
 T[7794]={lvl=60,min=40,obj={{"item",4338,60}},sort=1519}
 T[7795]={lvl=60,min=50,obj={{"item",14047,60}},sort=1519}
 T[7796]={lvl=60,min=50,obj={{"item",14047,20}},sort=1519}
+T[7797]={lvl=1,min=60,sort=0}
 T[7798]={lvl=60,min=26,obj={{"item",4306,60}},sort=1657}
 T[7799]={lvl=60,min=40,obj={{"item",4338,60}},sort=1657}
 T[7800]={lvl=60,min=50,obj={{"item",14047,60}},sort=1657}
@@ -3197,6 +3201,7 @@ T[7849]={lvl=50,min=46,obj={{"item",19069,1},{"item",19070,1}},sort=47}
 T[7850]={lvl=50,min=46,obj={{"item",19071,10}},sort=47}
 T[7861]={lvl=51,min=46,obj={{"monster",7995,1},{"monster",2648,20}},sort=47}
 T[7862]={lvl=51,min=46,obj={{"monster",2643,20},{"monster",2645,20},{"monster",2646,20},{"monster",2647,20}},sort=47}
+T[7865]={lvl=60,min=45,sort=331}
 T[7868]={lvl=60,min=45,sort=331}
 T[7869]={lvl=0,min=0,sort=0}
 T[7870]={lvl=0,min=0,sort=0}
@@ -3332,6 +3337,8 @@ T[8257]={lvl=52,min=50,obj={{"item",20025,1}},sort=-262}
 T[8258]={lvl=60,min=58,obj={{"item",18880,1}},sort=-82}
 T[8259]={lvl=60,min=58,sort=-82}
 T[8262]={lvl=60,min=45,sort=3358}
+T[8263]={lvl=34,min=25,obj={{"min_reputation",510,3000}},sort=3358}
+T[8264]={lvl=44,min=35,obj={{"min_reputation",510,3000}},sort=3358}
 T[8265]={lvl=60,min=45,obj={{"min_reputation",510,3000}},sort=3358}
 T[8266]={lvl=60,min=10,obj={{"item",20256,1}},sort=3277}
 T[8268]={lvl=60,min=10,obj={{"item",20256,1}},sort=3277}
@@ -3447,6 +3454,8 @@ T[8436]={lvl=39,min=30,obj={{"item",20559,3}},sort=3358}
 T[8437]={lvl=49,min=40,obj={{"item",20559,3}},sort=3358}
 T[8438]={lvl=59,min=50,obj={{"item",20559,3}},sort=45}
 T[8439]={lvl=60,min=60,obj={{"item",20559,3}},sort=3358}
+T[8440]={lvl=39,min=30,obj={{"item",20559,3}},sort=3358}
+T[8441]={lvl=49,min=40,obj={{"item",20559,3}},sort=3358}
 T[8443]={lvl=60,min=60,obj={{"item",20559,3}},sort=3358}
 T[8444]={lvl=58,min=55,sort=1377}
 T[8445]={lvl=58,min=55,sort=1377}
@@ -3465,6 +3474,7 @@ T[8470]={lvl=55,min=45,obj={{"item",20741,1},{"min_reputation",576,0}},sort=361}
 T[8471]={lvl=56,min=50,obj={{"item",20742,1},{"min_reputation",576,0}},sort=618}
 T[8481]={lvl=60,min=45,obj={{"item",21144,1},{"item",21145,1},{"min_reputation",576,42000}},sort=1769}
 T[8484]={lvl=60,min=45,obj={{"item",21155,1},{"min_reputation",576,42000}},races=2973060173,sort=1769}
+T[8485]={lvl=60,min=45,obj={{"item",21155,1},{"min_reputation",576,42000}},races=1309324210,sort=1769}
 T[8492]={lvl=60,min=1,obj={{"item",2840,20}},sort=-365}
 T[8494]={lvl=60,min=1,obj={{"item",3575,20}},sort=-365}
 T[8499]={lvl=60,min=1,obj={{"item",12359,20}},sort=-365}
@@ -4093,6 +4103,12 @@ T[82657]={lvl=45,min=30,obj={{"item",217268,2},{"item",217270,2},{"item",8153,1}
 T[82662]={lvl=40,min=40,obj={{"item",217281,4},{"item",3855,4},{"item",7941,2},{"item",7945,2}},sort=-121}
 T[82665]={lvl=40,min=40,obj={{"item",217281,4},{"item",3855,4},{"item",7941,2},{"item",7945,2}},sort=-121}
 T[83934]={lvl=60,min=55,obj={{"obtain_currency",3469,1}},sort=35}
+T[84011]={lvl=53,min=53,obj={{"item",219454,10}},sort=47}
+T[84012]={lvl=53,min=53,obj={{"item",219486,10}},sort=47}
+T[84013]={lvl=53,min=53,obj={{"item",219487,10}},sort=47}
+T[84014]={lvl=53,min=53,obj={{"item",219514,10}},sort=357}
+T[84015]={lvl=53,min=53,obj={{"item",219515,10}},sort=357}
+T[84016]={lvl=53,min=53,obj={{"item",219517,10}},sort=357}
 T[84124]={lvl=60,min=55,obj={{"criteria_tree",166786,1}},sort=-81}
 T[84135]={lvl=60,min=55,sort=987}
 T[84137]={lvl=60,min=55,next=84138,sort=2317}
@@ -4152,6 +4168,7 @@ T[84197]={lvl=60,min=58,obj={{"item",16686,1},{"item",16688,1}},races=2973060173
 T[84198]={lvl=60,min=58,obj={{"item",16727,1},{"item",16726,1}},races=2973060173,sort=1537}
 T[84199]={lvl=60,min=58,obj={{"item",16693,1},{"item",16690,1}},races=2973060173,sort=1537}
 T[84200]={lvl=60,min=58,obj={{"item",16707,1},{"item",16721,1}},races=2973060173,sort=1537}
+T[84201]={lvl=60,min=58,obj={{"item",16698,1},{"item",16700,1}},races=2973060173,sort=1537}
 T[84202]={lvl=60,min=58,obj={{"item",16731,1},{"item",16730,1}},races=2973060173,sort=1537}
 T[84203]={lvl=60,min=58,obj={{"item",16720,1},{"item",16706,1}},races=1309324210,sort=1637}
 T[84204]={lvl=60,min=58,obj={{"item",16677,1},{"item",16674,1}},races=1309324210,sort=1637}
@@ -4743,18 +4760,3 @@ T[94312]={lvl=60,min=1,obj={{"item",264112,1},{"item",10052,1}},sort=16941}
 T[94313]={lvl=60,min=1,obj={{"item",264113,1},{"item",10008,1}},sort=16941}
 T[94314]={lvl=60,min=1,obj={{"item",264114,1},{"item",10042,1}},sort=16941}
 T[94315]={lvl=60,min=1,obj={{"item",264115,1},{"item",7061,1}},sort=16941}
-T[94316]={lvl=60,min=1,obj={{"item",264116,1},{"item",9224,1}},sort=16941}
-T[94317]={lvl=60,min=1,obj={{"item",264117,1},{"item",12190,1}},sort=16941}
-T[94318]={lvl=60,min=1,obj={{"item",264118,1},{"item",13457,1}},sort=16941}
-T[94319]={lvl=60,min=1,obj={{"item",264119,1},{"item",9233,1}},sort=16941}
-T[94320]={lvl=60,min=1,obj={{"item",264120,1},{"item",9088,1}},sort=16941}
-T[94321]={lvl=60,min=1,obj={{"item",264121,1},{"item",13513,1}},sort=16941}
-T[94322]={lvl=60,min=1,obj={{"item",264122,1},{"item",3387,1}},sort=16941}
-T[94323]={lvl=60,min=1,obj={{"item",264123,1},{"item",18253,1}},sort=16941}
-T[94324]={lvl=60,min=1,obj={{"item",264124,1},{"item",246948,1}},sort=16941}
-T[94325]={lvl=60,min=1,obj={{"item",264125,1},{"item",12417,1}},sort=16941}
-T[94326]={lvl=60,min=1,obj={{"item",264126,1},{"item",12416,1}},sort=16941}
-T[94327]={lvl=60,min=1,obj={{"item",264127,1},{"item",7929,1}},sort=16941}
-T[94328]={lvl=60,min=1,obj={{"item",264128,1},{"item",7969,1}},sort=16941}
-T[94329]={lvl=60,min=1,obj={{"item",264129,1},{"item",12422,1}},sort=16941}
-T[94330]={lvl=60,min=1,obj={{"item",264130,1},{"item",20549,1}},sort=16941}
