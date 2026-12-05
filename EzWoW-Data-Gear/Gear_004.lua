@@ -11,46 +11,6 @@
 --                    minLvl, chance (0..1), creature=npcID, map=instance mapID, n=number of npcs}, ... }
 local T
 T = EzWoW_Data._Table("Gear", "foreverVendors")
-T[18794]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
-T[18795]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
-T[18839]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
-T[18841]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
-T[18854]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18856]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18857]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18858]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18859]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18862]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18863]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18864]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
-T[18902]={{boss="Lelanai",npc=4730,zone="Darnassus"}}
-T[18949]={{boss="Saenorion",npc=4225,zone="Darnassus"}}
-T[19029]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19030]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19031]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19032]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19045]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19046]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19083]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19084]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19085]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19086]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19087]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19088]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19089]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19090]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19091]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19092]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19093]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19094]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19095]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19096]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19097]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19098]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19099]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19100]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
-T[19101]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19102]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19103]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
 T[19104]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19301]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}
@@ -1284,3 +1244,15 @@ T[5187]={{boss="Rhahk'Zor",chance=95,creature=644,inst="죽음의 폐광",map=36
 T[5191]={{boss="Edwin VanCleef",chance=20,creature=639,inst="죽음의 폐광",map=36,minLvl=21,n=1}}
 T[5192]={{boss="Mr. Smite",chance=40,creature=646,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
 T[5193]={{boss="Edwin VanCleef",chance=30,creature=639,inst="죽음의 폐광",map=36,minLvl=21,n=1}}
+T[5194]={{boss="Sneed",chance=35,creature=643,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5195]={{boss="Sneed",chance=65,creature=643,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5196]={{boss="Mr. Smite",chance=40,creature=646,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5197]={{boss="Cookie",chance=65,creature=645,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5198]={{boss="Cookie",chance=35,creature=645,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5199]={{boss="Gilnid",chance=55,creature=1763,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5200]={{boss="Captain Greenskin",chance=30,creature=647,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5201]={{boss="Captain Greenskin",chance=40,creature=647,inst="죽음의 폐광",map=36,minLvl=20,n=1}}
+T[5202]={{boss="Edwin VanCleef",chance=30,creature=639,inst="죽음의 폐광",map=36,minLvl=21,n=1}}
+T[5207]={{boss="Bleak Worg 외 15",chance=0.045,creature=3861,inst="그림자송곳니 성채",map=33,minLvl=18,n=16},{boss="상자: Large Battered Chest 외 17",chance=1.25,creature=-75293,inst="죽음의 폐광",map=36,minLvl=16,n=18},{boss="상자: Large Battered Chest 외 12",chance=1.25,creature=-75293,inst="통곡의 동굴",map=43,minLvl=17,n=13}}
+T[5212]={{boss="Bleak Worg 외 5",chance=0.045,creature=3861,inst="그림자송곳니 성채",map=33,minLvl=18,n=6},{boss="상자: Large Battered Chest 외 10",chance=1.25,creature=-75293,inst="죽음의 폐광",map=36,minLvl=16,n=11},{boss="상자: Large Battered Chest 외 6",chance=1.25,creature=-75293,inst="통곡의 동굴",map=43,minLvl=17,n=7},{boss="Earthborer 외 10",chance=0.08,creature=11320,inst="성난불길 협곡",map=389,minLvl=13,n=11}}
+T[5213]={{boss="Greater Kraul Bat",chance=0.009,creature=4539,inst="가시덩굴 우리",map=47,minLvl=32,n=1},{boss="Stonevault Ambusher 외 2",chance=0.009,creature=7175,inst="울다만",map=70,minLvl=35,n=3},{boss="Mekgineer Thermaplugg 외 7",chance=0.433,creature=7800,inst="놈리건",map=90,minLvl=31,n=8},{boss="Withered Reaver 외 14",chance=0.018,creature=7328,inst="가시덩굴 구릉",map=129,minLvl=34,n=15},{boss="Scarlet Tracking Hound 외 12",chance=0.022,creature=4304,inst="붉은십자군 수도원",map=189,minLvl=33,n=13}}

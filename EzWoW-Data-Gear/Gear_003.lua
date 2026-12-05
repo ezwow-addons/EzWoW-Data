@@ -8,10 +8,6 @@
 --   foreverVendors : [itemID] = { {zone, boss=vendor name, npc=npcID, side?}, ... } side "alliance"/"horde"/"both"
 local T
 T = EzWoW_Data._Table("Gear", "craftInfo")
-T[252569]={reag={{4304,10},{4236,3},{249428,4},{4291,2},{5500,3},{249427,2}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 60, 약간 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 60, 약간 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 60, Friendly\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 60, Friendly"}
-T[252570]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7069,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252571]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{7070,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
-T[252572]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{3864,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
 T[252573]={reag={{4304,12},{4236,4},{249428,6},{8343,2},{5500,4},{249427,3}},src="도안 · 대니얼 스티치송 (붉은마루 산맥 10, 72.5) 판매 · 상인의 호의 90, 우호적\n도안 · 파와니 (불모의 땅 49.6, 29.6) 판매 · 상인의 호의 90, 우호적",srcEn="Pattern · sold by Daniel Stitchsong (Redridge Mountains 10, 72.5) · Merchant's Favor 90, Honored\nPattern · sold by Pawani (The Barrens 49.6, 29.6) · Merchant's Favor 90, Honored"}
 T[252574]={reag={{8170,12},{15408,4},{14341,1}},src="",srcEn=""}
 T[252575]={reag={{8170,6},{15408,6},{14341,1}},src="",srcEn=""}
@@ -205,8 +201,8 @@ T[260807]={reag={{4234,10},{10559,10},{11175,2},{10558,1}},src="설계도 · 프
 T[260808]={reag={{6037,1},{249431,1}},src="",srcEn=""}
 T[260809]={reag={{10561,1},{10560,1},{10505,1},{260808,1}},src="",srcEn=""}
 T[260810]={reag={{10518,1},{260804,1}},src="설계도 · 프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적\n설계도 · 피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적",srcEn="Schematic · sold by Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored\nSchematic · sold by Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored"}
-T[260811]={reag={{10561,1},{10558,1},{15994,2}},src="설계도 · 프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적\n설계도 · 피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적",srcEn="Schematic · sold by Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored\nSchematic · sold by Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored"}
-T[260812]={reag={{12359,5},{16203,5}},src="설계도 · 프리츠 피즐 (붉은마루 산맥 10.4, 74.2) 판매 · 상인의 호의 270, 우호적\n설계도 · 피즐퓨즈 (불모의 땅 49.8, 29.6) 판매 · 상인의 호의 270, 우호적",srcEn="Schematic · sold by Fritz Fizzle (Redridge Mountains 10.4, 74.2) · Merchant's Favor 270, Honored\nSchematic · sold by Fizzlefuse (The Barrens 49.8, 29.6) · Merchant's Favor 270, Honored"}
+T[260811]={reag={{10561,1},{10558,1},{15994,2}},src="",srcEn=""}
+T[260812]={reag={{12359,5},{16203,5}},src="",srcEn=""}
 T[260813]={reag={{12359,1},{249726,1}},src="",srcEn=""}
 T[260814]={reag={{15992,2},{14047,3},{260813,1}},src="",srcEn=""}
 T[260815]={reag={{12359,2},{249429,1}},src="",srcEn=""}
@@ -1308,8 +1304,8 @@ T[20228]={{lvl=45,qid=8265,title="고급 파멸단 구급품",titleEn="Defiler's
 T[20229]={{lvl=0,qid=8263,title="기본 파멸단 구급품",titleEn="Defiler's Basic Care Package"}}
 T[20230]={{lvl=0,qid=8264,title="일반 파멸단 구급품",titleEn="Defiler's Standard Care Package"}}
 T[20231]={{lvl=45,qid=8262,title="고급 아라소르 구급품",titleEn="Arathor Advanced Care Package"}}
-T[20233]={{lvl=0,qid=8260,title="Arathor Basic Care Package"}}
-T[20236]={{lvl=0,qid=8261,title="Arathor Standard Care Package"}}
+T[20233]={{lvl=0,qid=8260,title="기본 아라소르 구급품",titleEn="Arathor Basic Care Package"}}
+T[20236]={{lvl=0,qid=8261,title="일반 아라소르 구급품",titleEn="Arathor Standard Care Package"}}
 T[20709]={{lvl=13,qid=97237,title="서가에서 골라 담기",titleEn="Shelf Picked"}}
 T[21946]={{lvl=58,qid=8921,title="심령체 추출기",titleEn="The Ectoplasmic Distiller"}}
 T[22057]={{lvl=58,qid=8996,title="보들리에게 돌아가기",titleEn="Return to Bodley"}}
@@ -1320,11 +1316,11 @@ T[22243]={{lvl=20,qid=65603,title="결속",titleEn="The Binding (Incubus) [Storm
 T[22244]={{lvl=30,qid=1795,title="결속",titleEn="The Binding (Felhunter)"}}
 T[22320]={{lvl=58,qid=8921,title="심령체 추출기",titleEn="The Ectoplasmic Distiller"}}
 T[22344]={{lvl=58,qid=8996,title="보들리에게 돌아가기",titleEn="Return to Bodley"}}
-T[22742]={{lvl=0,qid=9272,title="Dressing the Part"}}
-T[22743]={{lvl=0,qid=9272,title="Dressing the Part"}}
-T[22744]={{lvl=0,qid=9272,title="Dressing the Part"}}
-T[22745]={{lvl=0,qid=9272,title="Dressing the Part"}}
-T[22746]={{lvl=0,qid=9272,title="Dressing the Part"}}
+T[22742]={{lvl=0,qid=9272,title="해적 복장 입기",titleEn="Dressing the Part"}}
+T[22743]={{lvl=0,qid=9272,title="해적 복장 입기",titleEn="Dressing the Part"}}
+T[22744]={{lvl=0,qid=9272,title="해적 복장 입기",titleEn="Dressing the Part"}}
+T[22745]={{lvl=0,qid=9272,title="해적 복장 입기",titleEn="Dressing the Part"}}
+T[22746]={{lvl=0,qid=9272,title="해적 복장 입기",titleEn="Dressing the Part"}}
 T[190308]={{lvl=20,qid=65602,title="사랑이란 무얼까?",titleEn="What Is Love?"}}
 T[211527]={{lvl=14,qid=79976,title="여기가 분명해",titleEn="This Must Be The Place"}}
 T[213105]={{lvl=40,minLevel=26,qid=79678,side="both",title="시식회"}}
@@ -2522,3 +2518,43 @@ T[18788]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18789]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18790]={{boss="Zjolnir",npc=7952,zone="Durotar"}}
 T[18793]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
+T[18794]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
+T[18795]={{boss="Harb Clawhoof",npc=3685,zone="Mulgore"}}
+T[18839]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
+T[18841]={{boss="Master Sergeant Biggins",npc=12781,zone="Stormwind City"}}
+T[18854]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18856]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18857]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18858]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18859]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18862]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18863]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18864]={{boss="Officer Areyn",npc=12805,zone="Stormwind City"}}
+T[18902]={{boss="Lelanai",npc=4730,zone="Darnassus"}}
+T[18949]={{boss="Saenorion",npc=4225,zone="Darnassus"}}
+T[19029]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19030]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19031]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19032]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19045]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19046]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19083]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19084]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19085]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19086]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19087]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19088]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19089]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19090]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19091]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19092]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19093]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19094]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19095]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19096]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19097]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19098]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19099]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19100]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
+T[19101]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
+T[19102]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}

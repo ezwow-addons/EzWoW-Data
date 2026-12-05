@@ -4,22 +4,6 @@
 --                    minLvl, chance (0..1), creature=npcID, map=instance mapID, n=number of npcs}, ... }
 local T
 T = EzWoW_Data._Table("Gear", "gearDrops")
-T[17719]={{boss="Tinkerer Gizlock",chance=33.333,creature=13601,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17728]={{boss="Rotgrip",chance=40,creature=13596,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17730]={{boss="Rotgrip",chance=20,creature=13596,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17732]={{boss="Rotgrip",chance=40,creature=13596,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17734]={{boss="Landslide",chance=25,creature=12203,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17736]={{boss="Landslide",chance=25,creature=12203,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17737]={{boss="Landslide",chance=25,creature=12203,inst="마라우돈",map=349,minLvl=50,n=1}}
-T[17738]={{boss="Celebras the Cursed",chance=33.333,creature=12225,inst="마라우돈",map=349,minLvl=49,n=1}}
-T[17739]={{boss="Celebras the Cursed",chance=33.333,creature=12225,inst="마라우돈",map=349,minLvl=49,n=1}}
-T[17740]={{boss="Celebras the Cursed",chance=33.333,creature=12225,inst="마라우돈",map=349,minLvl=49,n=1}}
-T[17741]={{boss="Meshlok the Harvester",chance=33.333,creature=12237,inst="마라우돈",map=349,minLvl=48,n=1}}
-T[17742]={{boss="Meshlok the Harvester",chance=33.333,creature=12237,inst="마라우돈",map=349,minLvl=48,n=1}}
-T[17744]={{boss="Noxxion",chance=40,creature=13282,inst="마라우돈",map=349,minLvl=48,n=1}}
-T[17745]={{boss="Noxxion",chance=20,creature=13282,inst="마라우돈",map=349,minLvl=48,n=1}}
-T[17746]={{boss="Noxxion",chance=40,creature=13282,inst="마라우돈",map=349,minLvl=48,n=1}}
-T[17748]={{boss="Razorlash",chance=25,creature=12258,inst="마라우돈",map=349,minLvl=48,n=1}}
 T[17749]={{boss="Razorlash",chance=25,creature=12258,inst="마라우돈",map=349,minLvl=48,n=1}}
 T[17750]={{boss="Razorlash",chance=25,creature=12258,inst="마라우돈",map=349,minLvl=48,n=1}}
 T[17751]={{boss="Razorlash",chance=25,creature=12258,inst="마라우돈",map=349,minLvl=48,n=1}}
