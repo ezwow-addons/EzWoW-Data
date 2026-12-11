@@ -11,6 +11,7 @@
 --                    minLvl, chance (0..1), creature=npcID, map=instance mapID, n=number of npcs}, ... }
 local T
 T = EzWoW_Data._Table("Gear", "foreverVendors")
+T[19102]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19103]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
 T[19104]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19301]={{boss="Gaelden Hammersmith",npc=13216,zone=""},{boss="Grunnda Wolfheart",npc=13218,zone=""}}

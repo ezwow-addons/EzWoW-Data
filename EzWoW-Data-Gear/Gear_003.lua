@@ -1290,8 +1290,8 @@ T[17048]={{lvl=40,qid=580,title="위스키 슬림의 잃어버린 술병",titleE
 T[18042]={{lvl=52,qid=7342,title="화살 거래",titleEn="Arrows Are For Sissies"}}
 T[18160]={{lvl=20,qid=2478,title="미션 임파서블: 잘하면 가능",titleEn="Mission: Possible But Not Probable"},{lvl=20,qid=2359,title="클라벤의 탑",titleEn="Klaven's Tower"}}
 T[18807]={{lvl=60,minLevel=58,qid=7668,side="both",title="다크리버의 위협"}}
-T[19150]={{lvl=0,qid=7863,title="Sentinel Basic Care Package"}}
-T[19151]={{lvl=0,qid=7864,title="Sentinel Standard Care Package"}}
+T[19150]={{lvl=0,qid=7863,title="기본 파수대 구급품",titleEn="Sentinel Basic Care Package"}}
+T[19151]={{lvl=0,qid=7864,title="일반 파수대 구급품",titleEn="Sentinel Standard Care Package"}}
 T[19152]={{lvl=45,qid=7865,title="고급 파수대 구급품",titleEn="Sentinel Advanced Care Package"}}
 T[19153]={{lvl=45,qid=7868,title="고급 정찰대 구급품",titleEn="Outrider Advanced Care Package"}}
 T[19154]={{lvl=0,qid=7866,title="Outrider Basic Care Package"}}
@@ -2557,4 +2557,3 @@ T[19098]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19099]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
 T[19100]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
 T[19101]={{boss="Grunnda Wolfheart",npc=13218,zone=""}}
-T[19102]={{boss="Gaelden Hammersmith",npc=13216,zone=""}}
