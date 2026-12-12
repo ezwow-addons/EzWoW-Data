@@ -1125,6 +1125,9 @@ T[17067]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,mi
 T[17068]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[17075]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[17078]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
+T[18202]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1},{boss="Azuregos",chance=20,creature=6109,inst="월드 보스",map=-1,minLvl=63,n=1}}
+T[18203]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1},{boss="Magmadar",chance=20,creature=11982,inst="화산 심장부",map=409,minLvl=63,n=1}}
+T[18204]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1},{boss="Lord Kazzak",chance=20,creature=12397,inst="월드 보스",map=-1,minLvl=63,n=1}}
 T[18205]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[18813]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[228162]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
@@ -1145,38 +1148,85 @@ T[278212]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,min
 T[278213]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278214]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278215]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278216]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278217]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278218]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278219]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278220]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278221]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278222]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278224]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278226]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278227]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278228]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278229]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278236]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278237]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278238]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278239]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278240]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278247]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278248]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278250]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278251]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278253]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278254]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278255]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278256]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278257]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278258]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278259]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278260]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278263]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278264]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278266]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
-T[278269]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278267]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278268]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278269]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278270]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278271]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278272]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278273]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278274]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278275]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278277]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278278]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278280]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278294]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278295]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278296]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278297]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278298]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278299]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278300]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278301]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278302]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278303]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278304]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278305]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278306]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278307]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278308]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278309]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278310]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278311]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278312]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278313]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278314]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278315]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278316]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278317]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278318]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278319]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278320]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278322]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278389]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278390]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278394]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278395]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278405]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278410]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278411]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278412]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278413]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278414]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
@@ -1186,24 +1236,53 @@ T[278418]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2
 T[278419]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278420]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278421]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278422]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278424]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278425]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278426]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278427]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278428]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278429]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278430]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278431]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278432]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278433]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278434]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278435]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278436]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278438]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278439]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278440]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278441]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278442]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278443]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278445]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278449]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278450]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278451]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278453]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278455]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278456]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278461]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278463]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278464]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278473]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278474]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278475]={{boss="Nythus the Dreambound",creature=250078,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278477]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278480]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278481]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278488]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278496]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278497]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278498]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278500]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278501]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278502]={{boss="Tracker Stillwind",creature=250074,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278503]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278504]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278505]={{boss="Kathris the Haunted",creature=250077,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278506]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278508]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278509]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278510]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
@@ -1213,8 +1292,15 @@ T[278514]={{boss="Old Gloomlurker",creature=250070,inst="하이잘 정상",map=2
 T[278519]={{boss="Bandalar",creature=249790,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278520]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278524]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278526]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278537]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278538]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278539]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278541]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278542]={{boss="Elder Minderel",creature=253861,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278545]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278546]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[278547]={{boss="Sylvestris Dusksong",creature=257638,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[278548]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[278549]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[278550]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
@@ -1222,56 +1308,104 @@ T[278551]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,m
 T[278552]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[278553]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
 T[278555]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278607]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278611]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278614]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278615]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278616]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278656]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278657]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278658]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278659]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278660]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278661]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278662]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278663]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278664]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278666]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278667]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278668]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278669]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278914]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278918]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278919]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278920]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278921]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278927]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278928]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278929]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278930]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278931]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278932]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278933]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278934]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278935]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278936]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278938]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278939]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278942]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278947]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278958]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[278959]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278960]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278961]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278962]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278963]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[278992]={{boss="Trash mobs",creature=0,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[279047]={{boss="Onyxia",creature=10184,inst="오닉시아의 둥지",map=249,minLvl=60,n=1}}
+T[279482]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279484]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279485]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279486]={{boss="Ancient of Decay",creature=250076,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279487]={{boss="Anara Chillwind",creature=249787,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279488]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279489]={{boss="Time-Lost Battalion",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279490]={{boss="Council of Thorns",creature=250082,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279491]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279492]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279493]={{boss="Chillhowl",creature=259867,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[279494]={{boss="Amethrax",creature=259907,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[279495]={{boss="Well of Sorrow",creature=259866,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[279496]={{boss="Khalith the Dreadspinner",creature=259902,inst="지하 심굴",map=3052,minLvl=60,n=1}}
+T[279497]={{boss="Elder Tangleclaw",creature=259904,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[279511]={{boss="Trash mobs",creature=0,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[279512]={{boss="Trash mobs",creature=0,inst="지하 심굴",map=3052,minLvl=60,n=1}}
 T[279513]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279514]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[279515]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279516]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279517]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[279518]={{boss="Trash mobs",creature=0,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[280206]={{boss="Gharalis the Abyssal",creature=250075,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[280207]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T[280213]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
+T[291869]={{boss="The Wild King",creature=250079,inst="하이잘 정상",map=2981,minLvl=60,n=1}}
 T = EzWoW_Data._Table("Gear", "bossDrops")
+T[10272]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184,worldDrop=true}}
+T[13123]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184,worldDrop=true}}
+T[16665]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
 T[17064]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[17067]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[17068]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[17075]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[17078]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17683]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184,worldDrop=true}}
+T[17962]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17963]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17964]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17965]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17966]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[17969]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[18202]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
+T[18203]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[18204]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[18205]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[18291]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[18422]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[18423]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[18705]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[18813]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
+T[21108]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[228162]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[228165]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[228166]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
@@ -1296,38 +1430,85 @@ T[278212]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
 T[278213]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
 T[278214]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
 T[278215]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
+T[278216]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278217]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278218]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278219]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278220]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278221]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278222]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278224]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
+T[278226]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278227]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278228]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278229]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[278236]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278237]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278238]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278239]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278240]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278247]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278248]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278250]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278251]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278253]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278254]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278255]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278256]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278257]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278258]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278259]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278260]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278263]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278264]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278266]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
-T[278269]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
+T[278267]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278268]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278269]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278270]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[278271]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278272]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278273]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278274]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278275]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278277]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278278]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278280]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278294]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278295]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278296]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278297]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278298]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278299]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278300]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278301]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278302]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[278303]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[278304]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[278305]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278306]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278307]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278308]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278309]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278310]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[278311]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
 T[278312]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
 T[278313]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278314]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278315]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278316]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
 T[278317]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278318]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
 T[278319]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278320]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278322]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278389]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
 T[278390]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
+T[278394]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[278395]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
 T[278405]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[278410]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
+T[278411]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
 T[278412]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
 T[278413]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278414]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
@@ -1337,24 +1518,53 @@ T[278418]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278419]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278420]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278421]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
+T[278422]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278424]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278425]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278426]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
+T[278427]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 T[278428]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278429]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[278430]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278431]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278432]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278433]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278434]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278435]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278436]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278438]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278439]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278440]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278441]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278442]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278443]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
+T[278445]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[278449]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[278450]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
+T[278451]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
+T[278453]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
+T[278455]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
 T[278456]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
+T[278461]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[278463]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
+T[278464]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
 T[278473]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
+T[278474]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[278475]={{boss="Nythus the Dreambound",inst="하이잘 정상",npc=250078}}
 T[278477]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 T[278480]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278481]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
+T[278488]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
+T[278496]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
+T[278497]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[278498]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278500]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278501]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278502]={{boss="Tracker Stillwind",inst="하이잘 정상",npc=250074}}
 T[278503]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
+T[278504]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[278505]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
+T[278506]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
 T[278508]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278509]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
 T[278510]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
@@ -1364,8 +1574,15 @@ T[278514]={{boss="Old Gloomlurker",inst="하이잘 정상",npc=250070}}
 T[278519]={{boss="Bandalar",inst="하이잘 정상",npc=249790}}
 T[278520]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278524]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278526]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[278537]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278538]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[278539]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
 T[278541]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278542]={{boss="Elder Minderel",inst="하이잘 정상",npc=253861}}
+T[278545]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[278546]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
+T[278547]={{boss="Sylvestris Dusksong",inst="하이잘 정상",npc=257638}}
 T[278548]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[278549]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[278550]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
@@ -1373,33 +1590,53 @@ T[278551]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[278552]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[278553]={{boss="Onyxia",inst="오닉시아의 둥지",npc=10184}}
 T[278555]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
+T[278607]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[278611]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
+T[278614]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[278615]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[278616]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[278656]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
 T[278657]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
+T[278658]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[278659]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
+T[278660]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
+T[278661]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[278662]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[278663]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
 T[278664]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278666]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
+T[278667]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[278668]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278669]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278914]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
 T[278918]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[278919]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
 T[278920]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
 T[278921]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[278927]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
+T[278928]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
+T[278929]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
+T[278930]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[278931]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[278932]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
+T[278933]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[278934]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
+T[278935]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278936]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278938]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278939]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278942]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
 T[278947]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278958]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
+T[278959]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278960]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278961]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278962]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278963]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[278992]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[279024]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
+T[279025]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
+T[279026]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 T[279028]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[279029]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
 T[279030]={{boss="Kathris the Haunted",inst="하이잘 정상",npc=250077}}
@@ -1414,22 +1651,37 @@ T[279295]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279303]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279304]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279305]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[279308]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279311]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279314]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
-T[279318]={{boss="Trash mobs",inst="하이잘 정상",npc=0},{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[279315]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[279318]={{boss="Trash mobs",inst="지하 심굴",npc=0},{boss="Trash mobs",inst="하이잘 정상",npc=0}}
 T[279319]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
+T[279482]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 T[279484]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[279485]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
 T[279486]={{boss="Ancient of Decay",inst="하이잘 정상",npc=250076}}
+T[279487]={{boss="Anara Chillwind",inst="하이잘 정상",npc=249787}}
+T[279488]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
+T[279489]={{boss="Time-Lost Battalion",inst="하이잘 정상",npc=0}}
+T[279490]={{boss="Council of Thorns",inst="하이잘 정상",npc=250082}}
 T[279491]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[279492]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
 T[279493]={{boss="Chillhowl",inst="지하 심굴",npc=259867}}
+T[279494]={{boss="Amethrax",inst="지하 심굴",npc=259907}}
+T[279495]={{boss="Well of Sorrow",inst="지하 심굴",npc=259866}}
 T[279496]={{boss="Khalith the Dreadspinner",inst="지하 심굴",npc=259902}}
+T[279497]={{boss="Elder Tangleclaw",inst="지하 심굴",npc=259904}}
 T[279511]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279512]={{boss="Trash mobs",inst="지하 심굴",npc=0}}
 T[279513]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
+T[279514]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
+T[279515]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
 T[279516]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
 T[279517]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
 T[279518]={{boss="Trash mobs",inst="하이잘 정상",npc=0}}
 T[280206]={{boss="Gharalis the Abyssal",inst="하이잘 정상",npc=250075}}
+T[280207]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 T[280213]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
+T[291869]={{boss="The Wild King",inst="하이잘 정상",npc=250079}}
 EzWoW_Data._Done("Gear")

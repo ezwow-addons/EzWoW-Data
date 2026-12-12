@@ -167,6 +167,7 @@ function D.GetModuleVersion(name)
 end
 
 local failed, queue, callbacks = {}, {}, {}
+local loading = {}
 local eventFrame
 
 local function inCombat()
@@ -215,12 +216,15 @@ local function loadNow(key, addon)
         failed[key] = "NO_API"
         return false
     end
+    loading[key] = true
     local ok, loaded, reason = pcall(loadFn, addon)
+    loading[key] = nil
     if not ok then
         failed[key] = "ERROR"
         return false
     end
     if not D.IsLoaded(key) then
+        if reason == "IN_COMBAT" or reason == "COMBAT" then return false, "COMBAT" end
         failed[key] = (not loaded and reason) or "NOT_LOADED"
         return false
     end
@@ -236,8 +240,8 @@ local function onCombatEnd()
     local pending = queue
     queue = {}
     for key in pairs(pending) do
-        local ok = D.IsAvailable(key) or (not failed[key] and not D.IsLoaded(key) and loadNow(key, "EzWoW-Data-" .. key))
-        runCallbacks(key, ok and true or false)
+        if D.IsLoaded(key) or failed[key] then runCallbacks(key, D.IsAvailable(key))
+        else D.Load(key) end
     end
 end
 
@@ -276,13 +280,18 @@ function D.Load(name, callback)
         callbacks[key] = callbacks[key] or {}
         table.insert(callbacks[key], callback)
     end
+    if loading[key] then return false, "LOADING" end
     if inCombat() then
         waitForCombatEnd(key)
         return false, "COMBAT"
     end
-    local ok = loadNow(key, addon)
+    local ok, reason = loadNow(key, addon)
+    if reason == "COMBAT" and inCombat() then
+        waitForCombatEnd(key)
+        return false, reason
+    end
     runCallbacks(key, ok)
-    return ok, failed[key]
+    return ok, reason or failed[key]
 end
 
 -- Module table, loading it out of combat when needed (nil if not available or incompatible).
